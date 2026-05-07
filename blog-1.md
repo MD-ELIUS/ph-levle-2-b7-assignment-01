@@ -19,7 +19,7 @@ myData.map((item: any) => console.log(item));
 
 ```
 
-`unknown` type also holds any type of variable but prevent to do an operation until you define the type of that variable. This ensures a safety check and prevent to run incorrect data types. which prevent run-time error.
+`unknown` type also holds any type of variable but prevent to do an operation until you define the type of that variable. This ensures a safety check and prevent to run incorrect data types. which prevent run-time error. So that if we want to store data into an `unknown` type first we need to narrow its type by checking it using type guard like `typeof`. This process is called `type narrowing`.
 
 ```
 let myData: unknown = "Hello World";
