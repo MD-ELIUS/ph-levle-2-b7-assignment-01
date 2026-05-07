@@ -28,4 +28,4 @@ const text = identity("Hello"); // string
 
 #### Conclusion
 
-So we finally understand that `Generics` allows different types of data with strict type accuracy within same function, class and components.
+So we finally understand that `Generics` allow to use different types of data with strict type accuracy within same function, class and components.
